@@ -1,10 +1,12 @@
 # Design System API Demo
 
-A Drupal 11.5 site (`11.5.0-beta1`) for trying the [Design System API](https://www.drupal.org/project/design_system_api):
+A Drupal 11.5 site for trying the [Design System API](https://www.drupal.org/project/design_system_api):
 one design contract, admin and frontend themes. Switch the theme and watch
 contract-based UI follow it without any theme-specific CSS.
 
-> **Pre-alpha.** The Design System API is in its design phase. This demo grows with it.
+> **Alpha.** The Design System API and its family are released as alphas on drupal.org
+> and run on Drupal 11.5 and 12. This demo shows them together; try it, and tell us
+> what breaks in the projects' issue queues.
 
 ## See it
 
@@ -48,13 +50,14 @@ says what it checks and where it writes:
 | `regions.mjs`, `contrib.mjs` (+ `*-gallery.mjs`) | Two design systems on one page: leaks and visual scores per approach |
 | `store-shots.mjs` | Screenshots for Advaita's project page |
 
-## Why Drupal 11.5 beta
+## Why Drupal 11.5
 
 The Design System API builds on core's Design Tokens API
-([#3531854](https://www.drupal.org/project/drupal/issues/3531854)), which first ships
-in tagged releases with Drupal `11.5.0-beta1` and `12.0.0-beta1`. The module supports
-both (`^11.5 || ^12`); the demo runs 11.5 so that contrib modules run unpatched.
-Drupal 12 is covered by the module's CI.
+([#3531854](https://www.drupal.org/project/drupal/issues/3531854)), new in Drupal
+11.5.0 and 12.0.0. The projects support both (`^11.5 || ^12`); the demo runs 11.5 so
+that the contrib modules it compares run unpatched: Gin, Paragraphs, Layout Paragraphs,
+Coffee and Environment Indicator have no Drupal 12 release yet (checked 2026-12-11).
+Drupal 12 is covered by each project's CI.
 
 What that means here:
 
@@ -211,7 +214,7 @@ Demo-only code, kept out of the module on purpose:
 
 | Part | Status |
 |---|---|
-| Drupal 11.5.0-beta1 (with the Design Tokens API), Standard profile, Olivero + Default Admin, Claro installed | Ready |
+| Drupal 11.5 (with the Design Tokens API), Standard profile, Olivero + Default Admin, Claro installed | Ready |
 | Demo content: *Meridian*, a magazine about architecture, design and places. `scripts/demo-content.php` (after the recipe `recipes/design_system_api_demo_content`) adds a standfirst and body to Article, 12 articles by four writers, 26 photos from `assets/demo-photos` (Unsplash License, see `CREDITS.md` there), Arabic (RTL) translations of the first two, a pending draft on node 2, a landing page built from paragraphs (`/about`), a Layout Paragraphs page (`/issue-14`) and a Canvas page (`/subscribe`). Safe to run again: `ddev drush php:script ../scripts/demo-content.php` | Ready |
 | Showcase (`recipes/design_system_api_demo_showcase`): editorial workflow on articles, Coffee, Masquerade (block on node 2), Paragraphs and Layout Paragraphs (the landing page types), Environment Indicator, Canvas, the Advaita theme, `advaita_showcase`, UI Kit's sample app (`ui_kit_demo`), and the display preferences selectors for every theme (Display preferences' own recipes) | Ready |
 | Design System API, Default Admin adapter, Media Library pilot, admin chrome; Claro adapter as the demo's own example (`web/modules/custom/ds_claro_adapter`) | Ready |

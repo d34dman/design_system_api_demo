@@ -17,8 +17,8 @@
         "drupal/canvas": "^1.12",
         "drupal/chosen": "^5.0",
         "drupal/coffee": "^2.0",
-        "drupal/core-composer-scaffold": "11.5.0-beta1",
-        "drupal/core-recommended": "11.5.0-beta1",
+        "drupal/core-composer-scaffold": "^11.5",
+        "drupal/core-recommended": "^11.5",
         "drupal/advaita": "^1.0@alpha",
         "drupal/design_system_api": "^1.0@alpha",
         "drupal/design_system_api_chrome-design_system_api_chrome": "^1.0.0-alpha8",
@@ -92,6 +92,6 @@
         }
     },
     "require-dev": {
-        "drupal/core-dev": "11.5.0-beta1"
+        "drupal/core-dev": "^11.5"
     }
 }
